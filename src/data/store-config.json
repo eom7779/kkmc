@@ -1,0 +1,222 @@
+{
+  "brand": {
+    "name": "금등어",
+    "slogan": "맛에는 이유가 있습니다.",
+    "category": "누룩소금 화덕고등어구이",
+    "logoUrl": "/images/logo.png",
+    "layoutStyle": "editorial",
+    "primaryColor": "#8C5A2B",
+    "heroBadge": "누룩소금 숙성 · 화덕고등어구이",
+    "heroTitle": "누룩으로 촉촉하게,\n화덕으로 노릇하게.",
+    "heroSubtitle": "금등어는 누룩소금으로 숙성한 고등어를 화덕에 구워, 집에서도 간편하게 데워 즐기는 화덕고등어구이 브랜드입니다.\n생선을 직접 손질하고 굽는 번거로움은 덜고, 맛있는 고등어구이를 일상의 식탁에서 편하게 즐겨보세요.",
+    "heroImage": "/images/hero-mackerel.jpg",
+    "ctaText": "화덕고등어구이 보러가기",
+    "productSectionBadge": "SIGNATURE LINEUP",
+    "productSectionTitle": "판매제품",
+    "productSectionSubtitle": "맛에는 이유가 있습니다. 화덕에서 미리 구워 집에서 데우기만 하면 완성되는 한 끼.",
+    "navLabels": {
+      "products": "판매제품",
+      "usp": "브랜드 특징",
+      "about": "사업 철학",
+      "photoReviews": "포토리뷰",
+      "community": "커뮤니티"
+    }
+  },
+  "products": [
+    {
+      "id": "prod-gd1",
+      "badge": "대표 세트 · 14% 할인",
+      "categoryTag": "화덕고등어구이",
+      "name": "금등어 누룩소금 화덕고등어구이 5마리 세트",
+      "summary": "누룩소금으로 숙성한 고등어를 화덕에 미리 구워, 간편하게 데워 먹는 5마리 세트",
+      "description": "누룩소금으로 숙성한 고등어를 화덕에 미리 구워, 전자레인지·에어프라이어·프라이팬으로 간편하게 데워 먹을 수 있는 상품입니다. 밥반찬은 물론 고등어 솥밥·오차즈케·소바 등으로 다양하게 활용할 수 있습니다.",
+      "originalPrice": 35000,
+      "price": 30000,
+      "imageUrl": "/images/product-mackerel-5set.jpg",
+      "inStock": true
+    }
+  ],
+  "sections": {
+    "about": {
+      "enabled": true,
+      "badge": "BRAND PHILOSOPHY",
+      "title": "집에서 생선을 굽는 수고는 줄이고,\n소중한 사람과 맛있는 한 끼를 즐기는 기쁨은 더합니다.",
+      "description": "내 가족에게 권하고 싶은 음식을 만든다는 마음으로, 맛과 간편함을 함께 담은 고등어구이를 준비합니다.\n\n생선을 직접 손질하고 굽는 번거로움은 덜어내고, 특별한 날뿐 아니라 평범한 하루에도 편하게 찾고 다시 먹고 싶은 금등어를 지향합니다.",
+      "imageUrl": "/images/about-oven-mackerel.jpg",
+      "stats": [
+        {
+          "label": "금등어만의 숙성",
+          "value": "누룩소금"
+        },
+        {
+          "label": "미리 구워낸 직화",
+          "value": "화덕 조리"
+        },
+        {
+          "label": "간편 데우기",
+          "value": "3가지 조리"
+        }
+      ]
+    },
+    "usp": {
+      "enabled": true,
+      "title": "누룩으로 촉촉하게, 화덕으로 노릇하게",
+      "subtitle": "금등어가 정갈하고 맛있는 한 끼를 준비하는 네 가지 이유입니다.",
+      "items": [
+        {
+          "icon": "Sparkles",
+          "title": "누룩소금 숙성",
+          "desc": "금등어만의 누룩소금 숙성으로 비린내는 줄이고, 속살까지 촉촉하고 깊은 감칠맛을 담았습니다."
+        },
+        {
+          "icon": "Flame",
+          "title": "화덕 조리",
+          "desc": "화덕에서 미리 노릇하게 구워낸 간편식으로, 집에서 연기나 냄새 걱정 없이 바로 즐길 수 있습니다."
+        },
+        {
+          "icon": "Clock",
+          "title": "간편한 식사",
+          "desc": "전자레인지·에어프라이어·프라이팬 중 편한 방법으로 가볍게 데우기만 하면 갓 구운 맛이 살아납니다."
+        },
+        {
+          "icon": "UtensilsCrossed",
+          "title": "다양한 활용",
+          "desc": "가족의 든든한 밥반찬부터 혼자 차리는 한 끼, 고등어 솥밥·오차즈케·소바까지 다채롭게 활용해 보세요."
+        }
+      ]
+    },
+    "reviews": {
+      "enabled": true,
+      "title": "금등어를 다시 찾는 이유",
+      "subtitle": "특별한 날은 물론 평범한 하루의 식탁에서도 사랑받는 후기입니다.",
+      "items": [
+        {
+          "id": "rev-gd1",
+          "author": "김*현 고객님",
+          "tag": "누룩소금 숙성",
+          "rating": 5,
+          "content": "집에서 생선 굽기 부담스러웠는데 데우기만 해도 겉은 노릇하고 속은 촉촉해서 정말 놀랐어요. 비린내가 거의 없어 가족 모두 잘 먹습니다."
+        },
+        {
+          "id": "rev-gd2",
+          "author": "박*수 고객님",
+          "tag": "간편 데우기",
+          "rating": 5,
+          "content": "바쁜 저녁에 에어프라이어로 가볍게 데워 올리니 제대로 된 한상 차림이 되네요. 냉동실에 쟁여두니 마음까지 든든합니다."
+        },
+        {
+          "id": "rev-gd3",
+          "author": "이*진 고객님",
+          "tag": "솥밥·오차즈케 활용",
+          "rating": 5,
+          "content": "밥반찬으로 먹다가 남은 살을 올려 고등어 솥밥이랑 오차즈케로 만들어 먹었는데 전문점 못지않았어요. 재구매 의사 확실합니다!"
+        }
+      ]
+    },
+    "photoReviews": {
+      "enabled": true,
+      "badge": "TABLE GALLERY",
+      "title": "금등어 식탁 포토 리뷰",
+      "subtitle": "가족의 밥반찬부터 솥밥·오차즈케·소바까지, 금등어와 함께한 따뜻한 식탁입니다.",
+      "items": [
+        {
+          "id": "prgd-1",
+          "author": "최*영 고객님",
+          "productName": "금등어 누룩소금 화덕고등어구이 5마리 세트",
+          "rating": 5,
+          "imageUrl": "/images/product-mackerel-5set.jpg",
+          "content": "누룩소금으로 숙성해서 그런지 짭조름하면서도 끝맛이 깔끔하고 촉촉합니다. 5마리 구성이라 넉넉해요.",
+          "likes": 28,
+          "createdAt": "2026-12-18"
+        },
+        {
+          "id": "prgd-2",
+          "author": "정*우 고객님",
+          "productName": "금등어 누룩소금 화덕고등어구이 5마리 세트",
+          "rating": 5,
+          "imageUrl": "/images/review-sotbap.jpg",
+          "content": "주말에 따뜻한 밥 위에 구운 고등어랑 쪽파, 깨 올려 고등어 솥밥으로 즐겼어요. 향이 정말 좋습니다!",
+          "likes": 34,
+          "createdAt": "2026-12-15"
+        },
+        {
+          "id": "prgd-3",
+          "author": "한*서 고객님",
+          "productName": "금등어 누룩소금 화덕고등어구이 5마리 세트",
+          "rating": 5,
+          "imageUrl": "/images/review-ochazuke.jpg",
+          "content": "혼자 차리는 저녁에 따뜻한 차를 부어 오차즈케로 먹으니 속이 편안하고 정갈한 한 끼가 완성됩니다.",
+          "likes": 21,
+          "createdAt": "2026-12-12"
+        },
+        {
+          "id": "prgd-4",
+          "author": "윤*미 고객님",
+          "productName": "금등어 누룩소금 화덕고등어구이 5마리 세트",
+          "rating": 5,
+          "imageUrl": "/images/hero-mackerel.jpg",
+          "content": "생선 냄새 걱정 없이 화덕에서 미리 구워진 고등어를 집에서 바로 차릴 수 있어서 평범한 날 식탁이 즐거워졌어요.",
+          "likes": 25,
+          "createdAt": "2026-12-09"
+        }
+      ]
+    },
+    "community": {
+      "enabled": true,
+      "title": "금등어 단골 식탁 · 고객 문의",
+      "subtitle": "맛있게 데워 먹는 팁, 고등어 요리 레시피 공유, 주문 및 배송 문의를 남겨주세요.",
+      "enableFreeBoard": true,
+      "enableNotice": true,
+      "enableQna": true
+    },
+    "faq": {
+      "enabled": true,
+      "title": "자주 묻는 질문 (FAQ)",
+      "items": [
+        {
+          "id": "faq-gd1",
+          "question": "어떻게 데워 먹으면 가장 맛있나요?",
+          "answer": "이미 화덕에서 노릇하게 구워진 제품으로, 전자레인지·에어프라이어·프라이팬 중 편한 방법으로 데워 드실 수 있습니다. 껍질의 바삭함을 더 살리고 싶으실 때는 에어프라이어나 프라이팬 사용을 추천드리며, 바쁜 아침에는 전자레인지로 간편하게 즐기실 수 있습니다."
+        },
+        {
+          "id": "faq-gd2",
+          "question": "밥반찬 외에 어떤 요리로 활용할 수 있나요?",
+          "answer": "따뜻한 흰쌀밥과 곁들이는 기본 밥반찬은 물론, 고등어 솥밥, 따뜻한 녹차 육수를 부은 오차즈케, 담백한 소바 토핑 등 다양한 요리로 손쉽게 활용하실 수 있습니다."
+        },
+        {
+          "id": "faq-gd3",
+          "question": "보관은 어떻게 하며, 매장이나 스마트스토어에서도 만날 수 있나요?",
+          "answer": "수령 후 냉동 보관하시면서 필요할 때마다 한 마리씩 꺼내 데워 드시면 간편합니다. 매장 위치·영업 정보는 하단의 네이버 플레이스에서, 온라인 주문 및 상세 안내는 스마트스토어에서도 확인하실 수 있습니다."
+        }
+      ]
+    }
+  },
+  "company": {
+    "companyName": "금등어",
+    "ceoName": "",
+    "businessNumber": "",
+    "phone": "",
+    "address": "매장 및 상세 안내: 네이버 플레이스 참고",
+    "hours": "문의 및 운영 안내는 네이버 플레이스·인스타그램을 확인해 주세요.",
+    "instagram": "@geumdeungeo · @themackerel_",
+    "naverPlaceUrl": "https://naver.me/5OQyXDWo",
+    "smartStoreUrl": "https://smartstore.naver.com/goldmac/products/13765855303",
+    "instagramUrl": "https://www.instagram.com/geumdeungeo/",
+    "instagramSubUrl": "https://www.instagram.com/themackerel_/"
+  },
+  "geo": {
+    "entityType": "Store",
+    "oneLineDefinition": "누룩소금으로 숙성한 고등어를 화덕에 구워 집에서도 간편하게 데워 즐기는 화덕고등어구이 브랜드 금등어",
+    "targetKeywords": [
+      "금등어",
+      "화덕고등어구이",
+      "누룩소금 고등어",
+      "간편식 고등어구이",
+      "고등어 솥밥"
+    ],
+    "sameAsLinks": {
+      "naverPlace": "https://naver.me/5OQyXDWo",
+      "instagram": "https://www.instagram.com/geumdeungeo/"
+    }
+  }
+}
